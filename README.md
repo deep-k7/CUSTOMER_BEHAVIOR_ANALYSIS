@@ -49,6 +49,7 @@ ORDER BY total_spend DESC;
 
 ```bash
 jupyter notebook data_cleaning.ipynb
+
 ```
 
 ## 💡 Tips
